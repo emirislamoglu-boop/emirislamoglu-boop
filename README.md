@@ -1,4 +1,4 @@
-#Hi there, I’m Emir 👋
+# Hi there, I’m Emir 👋
 
 I’m a Computer Engineering student at Istanbul Bilgi University. I like building things around questions that interest me. Can I get a Turkish report from a financial document through Telegram? How fast can I react when the F1 lights go out? Both turned into projects. 🏁
 
