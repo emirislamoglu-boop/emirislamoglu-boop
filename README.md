@@ -1,6 +1,11 @@
-# Hi there, I’m Emir 👋
+<img src="./github_arkaplan.png" alt="Pixel art ferry panorama at sunset" width="100%">
 
-I’m a Computer Engineering student at Istanbul Bilgi University. I like building things around questions that interest me. Can I get a Turkish report from a financial document through Telegram? How fast can I react when the F1 lights go out? Both turned into projects. 🏁
+<h1 align="center">Hi there, I’m Emir 👋</h1>
+
+<p align="center">
+  I study Computer Engineering at Istanbul Bilgi University.<br>
+  I like working with financial data and building the occasional game.
+</p>
 
 - 🔭 **I’m working on** Çınar Furniture Works, a PostgreSQL database for a furniture manufacturer. One of my favorite design questions so far was how to record an order for 100 screws when 60 arrive today and 40 next week.
 - 📊 **I’m exploring** investment banking through Bank of America’s job simulation. Right now, I’m looking at what rising content costs and cheaper competitors mean for a fictional streaming company.
